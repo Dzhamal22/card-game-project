@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Card Game</title>
+    <style>
+        body { background-color: #2e7d32; font-family: Arial, sans-serif; text-align: center; color: white; }
+        .card-container { display: flex; justify-content: center; gap: 15px; margin-top: 50px; }
+        .card { 
+            width: 120px; height: 180px; 
+            background: white; border-radius: 10px; 
+            color: black; font-size: 32px; 
+            display: flex; flex-direction: column; 
+            justify-content: center; align-items: center;
+            border: 2px solid #000;
+        }
+        .red { color: #d32f2f; } /* Красный цвет для червей и бубен */
+        .symbol { font-size: 50px; }
+    </style>
+</head>
+<body>
+
+    <h1>Игральные карты (Card Game)</h1>
+
+    <div class="card-container">
+        <!-- Пики -->
+        <div class="card">
+            <span>A</span>
+            <span class="symbol">&spades;</span>
+        </div>
+
+        <!-- Черви -->
+        <div class="card red">
+            <span>K</span>
+            <span class="symbol">&hearts;</span>
+        </div>
+
+        <!-- Бубны -->
+        <div class="card red">
+            <span>Q</span>
+            <span class="symbol">&diams;</span>
+        </div>
+
+        <!-- Трефы -->
+        <div class="card">
+            <span>J</span>
+            <span class="symbol">&clubs;</span>
+        </div>
+    </div>
+
+    <p style="margin-top: 30px;">
+        Использованы спецсимволы: 
+        &amp;spades; (♠), &amp;hearts; (♥), &amp;diams; (♦), &amp;clubs; (♣)
+    </p>
+
+</body>
+</html>
